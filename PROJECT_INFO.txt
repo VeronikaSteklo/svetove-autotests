@@ -1,0 +1,5 @@
+Проект: Svetove UI autotests
+Стек: Python, Playwright, pytest, Allure, Loguru, python-dotenv
+Тестов авторизации: 5 (1 positive + 4 negative; часть требует аккаунт)
+Каталог/карточка/корзина: базовые UI-проверки
+E2E: до формы оформления заказа; отправка заказа на production заблокирована

@@ -1,0 +1,3 @@
+[32m17:39:05[0m | [1mINFO    [0m | Старт теста: autotest/test_catalog.py::TestCatalog::test_catalog_filters_are_present
+[32m17:39:05[0m | [1mINFO    [0m | Открытие страницы: https://svetove.ru/catalog/khrustalnye-lyustry/
+[32m17:39:08[0m | [1mINFO    [0m | Завершение теста: autotest/test_catalog.py::TestCatalog::test_catalog_filters_are_present

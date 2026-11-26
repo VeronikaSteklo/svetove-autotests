@@ -1,0 +1,4 @@
+[32m17:38:51[0m | [1mINFO    [0m | Старт теста: autotest/test_authorization.py::TestAuthorization::test_negative_login[AUTH-NEG-04]
+[32m17:38:51[0m | [1mINFO    [0m | Открытие страницы: https://svetove.ru/catalog/khrustalnye-lyustry/?authorize=yes
+[32m17:38:53[0m | [1mINFO    [0m | Закрыто всплывающее подтверждение города Svetove
+[32m17:38:55[0m | [1mINFO    [0m | Завершение теста: autotest/test_authorization.py::TestAuthorization::test_negative_login[AUTH-NEG-04]

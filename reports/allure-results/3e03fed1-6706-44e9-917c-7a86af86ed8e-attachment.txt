@@ -1,0 +1,7 @@
+[32m17:39:13[0m | [1mINFO    [0m | Старт теста: autotest/test_order.py::test_e2e_login_catalog_product_cart_checkout
+[32m17:39:13[0m | [1mINFO    [0m | Открытие страницы: https://svetove.ru/catalog/khrustalnye-lyustry/?authorize=yes
+[32m17:39:15[0m | [1mINFO    [0m | Закрыто всплывающее подтверждение города Svetove
+[32m17:39:17[0m | [1mINFO    [0m | Открытие страницы: https://svetove.ru/catalog/khrustalnye-lyustry/
+[32m17:39:19[0m | [1mINFO    [0m | Открытие страницы: https://svetove.ru/catalog/product/163674/
+[32m17:39:20[0m | [1mINFO    [0m | Открытие страницы: https://svetove.ru/personal/cart/
+[32m17:39:24[0m | [1mINFO    [0m | Завершение теста: autotest/test_order.py::test_e2e_login_catalog_product_cart_checkout
